@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ProductClient/ProductClient.csproj" />
+  <Project Path="ProductServer/ProductServer.csproj" />
+</Solution>
